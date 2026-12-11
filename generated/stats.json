@@ -1,34 +1,34 @@
 {
   "user": "pedrodcarvalho",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "created_at": "2021-05-03T11:44:24Z",
   "followers": 5,
   "repos": 68,
   "stars": 0,
-  "contrib_last_year": 50,
-  "contrib_total": 660,
-  "commits": 588,
+  "contrib_last_year": 53,
+  "contrib_total": 663,
+  "commits": 591,
   "prs": 0,
   "issues": 0,
   "reviews": 0,
   "private": 0,
-  "active_days_total": 286,
-  "streak_current": 0,
+  "active_days_total": 287,
+  "streak_current": 1,
   "streak_longest": 10,
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 903285,
+      "bytes": 903303,
       "color": "#f1e05a"
     },
     {
       "name": "Jupyter Notebook",
-      "bytes": 903285,
+      "bytes": 903303,
       "color": "#DA5B0B"
     },
     {
       "name": "C",
-      "bytes": 420815,
+      "bytes": 448223,
       "color": "#555555"
     },
     {
@@ -77,7 +77,7 @@
       "color": "#6E4C13"
     }
   ],
-  "notebook_raw_bytes": 30145876,
-  "active_days_last_year": 22,
+  "notebook_raw_bytes": 30720370,
+  "active_days_last_year": 23,
   "best_day_last_year": 10
 }
